@@ -1,6 +1,6 @@
 {
-    "name": "The Golden Gym",
-    "short_name": "Golden Gym",
+    "name": "GoldenGym Reception",
+    "short_name": "GoldenGym Reception",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#000000",
